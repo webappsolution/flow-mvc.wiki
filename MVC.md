@@ -6,7 +6,7 @@ reusability and portability in mind for applications that need to co-exist on th
 writing 100% unique code bases for each. For the most part, views and their mediators need to be specific to their 
 platform, whereas the application and business logic should be reusable by all.
 
-![Screenshot](ref/images/sencha-mvcs-architecture.png)
+![Screenshot](https://github.com/WebAppSolutionInc/sencha-cafe-townsend/raw/master/ref/images/sencha-mvcs-architecture.png)
 
 ### Views
 Views are used exclusively for UI layout using Sencha components. There's no logic, event handling, or data marshaling
@@ -113,5 +113,4 @@ controllers. For development purposes, they often have mock and real, concrete i
 ### Models & Stores
 The models and stores are the client-side domain models and collections of domain models. They are often created, updated,
 and destroyed by controllers and used by mediators to marshall data for their respective views.
-
 
