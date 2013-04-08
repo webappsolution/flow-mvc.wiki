@@ -58,7 +58,7 @@ Ext.define("FlowMVC.mvc.controller.AbstractController", {
     ],
 
     ...
-
+)};
 ```
 
 We are ensured now that any reference to eventBus will be valid and useable at run time.
