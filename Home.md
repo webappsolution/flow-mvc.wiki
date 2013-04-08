@@ -31,5 +31,4 @@ For enterprises struggling with the myriad of choices available, FlowMVC and the
 *  [Reuse and portability demonstration of application and business objects by the ExtJS and Touch versions](wiki/reuse)
 *  [AsDoc like JSDuck Documentation](https://github.com/senchalabs/jsduck)
 *  [FlowMVC API Docs](http://www.webappsolution.com)
-*  [F.A.Q. and Contribution Guidelines](wiki/faq)
-*  [Resources and Mailing List](wiki/mailingist)
+*  [Resources](wiki/Resources)
