@@ -4,7 +4,7 @@
 
 Consistent and thoughtful project structure is essential to all projects. The code we develop will live on past our time on the project and the more clearly and consistently a project is structured the more readily the owners of the project can bring the next developers in and get up to speed. Simple is good and using familiar patterns should be encouraged. 
 
-Sencha MVC applications follow a unified directory structure that is the same for every app. Check out the [Getting Started Guide](http://docs.sencha.com/ext-js/4-0/#!/guide/getting_started) for a detailed explanation on the basic file structure. All classes are placed into the app folder which in turn contains the sub-folders to namespace your models, views, controllers, and stores. Here is the structure for our FlowMVC app:
+Sencha suggests following a unified directory structure that is the same for every app. Although not mandatory, the suggestions should be considered as best-practice guidelines to keep your application well organized, extensible and maintainable. Check out the [Getting Started Guide](http://docs.sencha.com/ext-js/4-0/#!/guide/getting_started) for a detailed explanation on the suggestions for basic file structure. Here is the structure for our FlowMVC app:
 
     build/                             --> output from the Sencha CMD tools
     docs/                              -->
@@ -38,4 +38,3 @@ Sencha MVC applications follow a unified directory structure that is the same fo
     build.xml                          --> build file for Ant
     LICENSE                            --> FlowMVC license file
     README.md                          --> project readme file
-
