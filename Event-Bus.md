@@ -7,6 +7,7 @@ Flex developers familiar with frameworks like Parsley and Swiz are familiar with
 
 Here we have the function addGlobalEventListener. Similar to Flex, developers use this function to tell the class to listen to the global event system and listen for a specific named event within a given scope.
 
+
 ```js
     /**
      * Creates an event handler for a given event dispatched on the application-level event bus. Facilitates
@@ -31,7 +32,9 @@ Here we have the function addGlobalEventListener. Similar to Flex, developers us
     }
 ```
 
+
 Equally important, we provide a class that cleans up event listeners added via the previous function to prevent leakage:
+
 
 ```js
     /**
@@ -54,6 +57,7 @@ Equally important, we provide a class that cleans up event listeners added via t
         this.removeListener(type, handler, scope)
     }
 ```
+
 
 If we need an object to dispatch events onto the global event system, typically the eventBus is injected into that class and the dispatchGlobalEvent function is called. FlowMVC provides an AbstractEvent type which developers extend and pass into the dispatchGlobalEvent function. This custom event is the hook used in the addGlobalEventListener to determine which events to listen for.
 
