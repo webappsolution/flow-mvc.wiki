@@ -53,19 +53,6 @@ Here we see this object being injected into the FlowMVC AbstractController class
 Ext.define("FlowMVC.mvc.controller.AbstractController", {
     extend: "Ext.app.Controller",
 
-    statics: {
-
-        /**
-         * {Ext.app.Application} ROOT_APPLICATION The Application instance this Controller is attached to.
-         */
-        ROOT_APPLICATION: null,
-
-        /**
-         * The logger for the object.
-         */
-        logger: FlowMVC.logger.Logger.getLogger("FlowMVC.mvc.controller.AbstractController")
-    },
-
     inject: [
         "eventBus"
     ],
