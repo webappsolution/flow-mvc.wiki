@@ -30,7 +30,6 @@ For enterprises struggling with the myriad of choices available, FlowMVC and the
 *  [FlexUnit like tests using Jasmine for both functional and asynchronous code blocks](wiki/unittests)
 *  [Flex like Asynchronous Tokens](wiki/promises)
 *  [Reuse and portability demonstration of application and business objects by the ExtJS and Touch versions](wiki/reuse)
-*  [Lazy loading of data services (*with auto-jsonify of external JSON data*)](wiki/lazyloading)
 *  [AsDoc like JSDuck Documentation](wiki/jsduck)
 *  [FlowMVC API Docs](http://www.webappsolution.com)
 *  [F.A.Q. and Contribution Guidelines](wiki/faq)
