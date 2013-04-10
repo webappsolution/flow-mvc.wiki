@@ -25,7 +25,7 @@ For enterprises struggling with the myriad of choices available, FlowMVC and the
 *  [Flex like Dependency injection](wiki/Dependency-Injection)
 *  [Flex like Event Bus](wiki/Event-Bus)
 *  [Flex like HTTP Data Services and Mocks](wiki/Data-Services-And-Mocks)
-*  [Flex like elimination of logic from View code using Mediators](wiki/Passive-View-And-Mediators)
+*  [Flex like implementation of Passive View using Mediators](wiki/Passive-View-And-Mediators)
 *  [FlexUnit like tests using Jasmine for both functional and asynchronous code blocks](wiki/Running-Unit-Tests)
 *  [Reuse and portability demonstration of application and business objects by the ExtJS and Touch versions](wiki/reuse)
 *  [AsDoc like JSDuck Documentation](https://github.com/senchalabs/jsduck)
