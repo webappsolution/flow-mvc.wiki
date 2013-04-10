@@ -65,7 +65,7 @@ In the AbstractMediator, the setupGlobalEventListeners functions is merely a mar
     }
 ```
 
-Here is an example from the LoginMediator in the [CafeTownsend Project](). Developers simply need to add there global event listeners here.
+Here is an example from the LoginMediator in the [CafeTownsend Project](https://github.com/WebAppSolutionInc/sencha-cafe-townsend). Developers simply need to add there global event listeners here.
 
 ```js
     /**
@@ -80,4 +80,3 @@ Here is an example from the LoginMediator in the [CafeTownsend Project](). Devel
         this.eventBus.addGlobalEventListener(CafeTownsend.event.AuthenticationEvent.LOGOUT_SUCCESS, this.onLogoutSuccess, this);
     },
 ```
-
