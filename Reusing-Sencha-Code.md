@@ -12,3 +12,66 @@ sencha-cafe-townsend/app/mediator/extjs/LoginMediator.js
 and
 
 sencha-cafe-townsend/app/mediator/touch/LoginMediator.js 
+
+To show you just how minimal the difference is, let's look at them. First off is the control configuration section:
+
+```js
+    // TOUCH
+    control: {
+        logInButton: {
+            tap: "onLoginButtonTap"
+        },
+        usernameTextField:      true,
+        passwordTextField:      true,
+        signInFailedLabel:      true
+    },
+
+    // EXTJS
+    control: {
+        "logInButton": {
+            click: "onLoginButtonClick"
+        },
+        usernameTextField:      true,
+        passwordTextField:      true,
+        signInFailedLabel:      true,
+    },
+```
+
+Touch supports tap while ExtJS supports click. But, they can both be handled via the same named function.
+
+Throughout the code, we reference what is essentially a loader giving the user feedback about what's happening:
+
+```js
+       // TOUCH
+        view.setMasked({
+            xtype: "loadmask",
+            message: nineam.locale.LocaleManager.getProperty("login.signingIn")
+        });
+
+       //EXTJS
+       view.setLoading(nineam.locale.LocaleManager.getProperty("login.signingIn"));
+```
+
+Control properties are not always the same across the two. For instance, here is the code to display a failure to sign in message. It's nearly identical.
+
+```js
+    //TOUCH
+    showSignInFailedMessage: function(message) {
+        this.logger.debug("showSignInFailedMessage: " + message);
+
+        var label = this.getSignInFailedLabel();
+        label.setHtml(message);
+        label.show();
+    },
+
+    //EXTJS
+    showSignInFailedMessage: function(message) {
+        this.logger.debug("showSignInFailedMessage: " + message);
+
+        var label = this.getComponentById("signInFailedLabel", this.getView());
+        label.setText(message);
+        label.show();
+    },
+```
+
+Other than these few minor examples, the code for the Mediators for both Touch and ExtJS are nearly identical! 
