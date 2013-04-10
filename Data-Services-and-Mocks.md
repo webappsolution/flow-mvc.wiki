@@ -73,9 +73,109 @@ Ext.define("CafeTownsend.controller.AuthenticationController", {
     inject: [
         "authenticationService",
         "employeeStore",
-        "authenticationServiceClass",
         "logger"
     ],
+
+    ...
+
 ```
 
+Note that we're injecting the AuthenticationService into the class. Here is the initial definition of that class along with it's exposed authenticate method:
 
+```js
+/**
+ * The authentication service object. Contains concrete Ajax calls.
+ */
+Ext.define("CafeTownsend.service.AuthenticationService", {
+    extend: "FlowMVC.mvc.service.AbstractService",
+
+    inject: [
+        "logger"
+    ],
+
+    /**
+     * The login ajax service call. Hits a json service and handles the success and fault accordingly.
+     *
+     * @param {String} username The username being authenticated.
+     * @param {String} password The password being authenticated.
+     */
+    authenticate: function(username, password) {
+        this.logger.debug("authenticate: username = " + username + ", password = " + password);
+
+        var deferred = Ext.create("Deft.promise.Deferred");
+        var me = this;
+
+        Ext.Ajax.request({
+            url: "data/login-success.json",
+            method: "post",
+            params: {
+                j_username: username,
+                j_password: password
+            },
+
+            success: function(response) {
+                this.logger.debug("authenticate.success");
+                me.success(response, deferred);
+            },
+
+            failure: function(response) {
+                this.logger.debug("authenticate.failure");
+                me.failure(response, deferred);
+            }
+        });
+
+        return deferred.promise;
+    },
+
+    ...
+
+```
+
+Here the call to the authenticate function in the service is made within the controller login function. Note that the callbacks for success and failure are passed in just like in the Flex version:
+
+```js
+    /**
+     * Performs authentication by using the referenced service and sets up the service success and failure
+     * callback handlers.
+     *
+     * @param {String} username The username being passed to authenticate the user.
+     * @param {String} password The password being passed to authenticate the user.
+     */
+    login: function(username, password) {
+        this.logger.debug("login: username = " + username + ", password = " + password);
+
+        this.executeServiceCall(this.authenticationService, this.authenticationService.authenticate, [username,   password], this.loginSuccess, this.loginFailure, this);
+    },
+
+    /**
+     * Handles the successful login service call and takes the response data packet as a parameter.
+     * Fires off the corresponding success event on the application-level event bus.
+     *
+     * @param {Object} response The response data packet from the successful service call.
+     */
+    loginSuccess: function(response) {
+        this.logger.info("loginSuccess");
+
+        // The server will send a token that can be used throughout the app to confirm that the user is authenticated.
+        this.setSessionToken(response.sessionToken);
+
+        var evt = Ext.create("CafeTownsend.event.AuthenticationEvent", CafeTownsend.event.AuthenticationEvent.LOGIN_SUCCESS);
+        this.eventBus.dispatchGlobalEvent(evt);
+    },
+
+    /**
+     * Handles the failed login service call and takes the response data packet as a parameter.
+     * Fires off the corresponding failure event on the application-level event bus.
+     *
+     * @param {Object} response The response data packet from the failed service call.
+     */
+    loginFailure: function(response) {
+        this.logger.warn("loginFailure");
+
+        this.resetSessionData();
+
+        var evt = Ext.create("CafeTownsend.event.AuthenticationEvent", CafeTownsend.event.AuthenticationEvent.LOGIN_FAILURE);
+        this.eventBus.dispatchGlobalEvent(evt);
+    }
+
+```
