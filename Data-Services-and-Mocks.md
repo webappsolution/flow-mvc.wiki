@@ -35,6 +35,7 @@ A typical Flex Controller class that uses this Service might look like this:
 
             public function execute(someData:Object):void
             {
+                 // the result and fault handlers are passed in as callbacks
                  this.service.execute(someData, this.httpResult, this.httpFault);
             }
 
@@ -49,6 +50,32 @@ A typical Flex Controller class that uses this Service might look like this:
                 Alert.show(faultstring);
             }
     }
+```
+
+In FlowMVC, we've created a AsyncToken, Responder, and ResponderError classes that make using the library for RPC operations feel very familiar to the code you write in a Flex application. We've also provided AbstractController, AbstractService, AbstractServiceMock, and AbstractEvent classes as convenience class that you override to facilitate use of the framework. These classes further help to abstract some of the underlying complexities into familiar Flex-like patterns.
+
+
+Here we have an example of using the AbstractController in a concrete example within the [CafeTownsend Project](https://github.com/WebAppSolutionInc/sencha-cafe-townsend)
+
+```js
+/**
+ * The AuthenticationController acts like a service controller with asynchronous callback methods for successful
+ * and failed authentication service calls.
+ */
+Ext.define("CafeTownsend.controller.AuthenticationController", {
+    extend: "FlowMVC.mvc.controller.AbstractController",
+
+    requires: [
+        "CafeTownsend.event.AuthenticationEvent",
+        "FlowMVC.mvc.service.rpc.Responder"
+    ],
+
+    inject: [
+        "authenticationService",
+        "employeeStore",
+        "authenticationServiceClass",
+        "logger"
+    ],
 ```
 
 
