@@ -21,6 +21,7 @@ In FlowMVC, we use Mediators as the view controller. We've provided the Abstract
 Handling of view events is done in the control configuration section of the Mediator. Here is an example where the Mediator is instructed to set up references to the controls with the itemIds of 'usernameTextField' and 'passwordTextField' as well as the control with the 'logInButton' itemId is mapped to the 'onLoginButtonClick' function. 
 
 
+
 ```js
     // set up view event to mediator mapping
     control: {
