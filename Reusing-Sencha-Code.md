@@ -37,7 +37,7 @@ To show you just how minimal the difference is, let's look at them. First off is
     },
 ```
 
-Touch supports tap while ExtJS supports click. But, they can both be handled via the same named function.
+Touch supports tap while ExtJS supports click. But, they can both be handled via the same named function although for clarity here, we name them appropriate to gesture type. 
 
 Throughout the code, we reference what is essentially a loader giving the user feedback about what's happening:
 
