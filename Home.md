@@ -27,7 +27,7 @@ For enterprises struggling with the myriad of choices available, FlowMVC and the
 *  [Flex like HTTP Data Services and Mocks](wiki/Data-Services-And-Mocks)
 *  [Flex like implementation of Passive View using Mediators](wiki/Passive-View-And-Mediators)
 *  [FlexUnit like tests using Jasmine for both functional and asynchronous code blocks](wiki/Running-Unit-Tests)
-*  [Reuse and portability demonstration of application and business objects by the ExtJS and Touch versions](wiki/reuse)
+*  [Reuse of code between ExtJS and Touch versions](wiki/Sencha-Code-Reuse)
 *  [AsDoc like JSDuck Documentation](https://github.com/senchalabs/jsduck)
 *  [FlowMVC API Docs](http://www.webappsolution.com)
 *  [Resources](wiki/Resources)
