@@ -52,7 +52,7 @@ A typical Flex Controller class that uses this Service might look like this:
     }
 ```
 
-In FlowMVC, we've created a AsyncToken, Responder, and ResponderError classes that make using the library for RPC operations feel very familiar to the code you write in a Flex application. We've also provided AbstractController, AbstractService, AbstractServiceMock, and AbstractEvent classes as convenience class that you override to facilitate use of the framework. These classes further help to abstract some of the underlying complexities into familiar Flex-like patterns.
+In FlowMVC, we've created AsyncToken and Responder classes that make using the library for RPC operations feel very familiar to the code you write in a Flex application. We've also provided AbstractController, AbstractService, AbstractServiceMock, and AbstractEvent classes as convenience class that you override to facilitate use of the framework. These classes further help to abstract some of the underlying complexities into familiar Flex-like patterns.
 
 
 Here we have an example of using the AbstractController in a concrete example within the [CafeTownsend Project](https://github.com/WebAppSolutionInc/sencha-cafe-townsend)
@@ -177,5 +177,84 @@ Here the call to the authenticate function in the service is made within the con
         var evt = Ext.create("CafeTownsend.event.AuthenticationEvent", CafeTownsend.event.AuthenticationEvent.LOGIN_FAILURE);
         this.eventBus.dispatchGlobalEvent(evt);
     }
+
+```
+
+Using [Sencha's DelayedTask](http://docs.sencha.com/touch/2-1/#!/api/Ext.util.DelayedTask) class, we've FlowMVC provides a simple AbstractServiceMock class that users can extend for mocking when back end services are not readily available.
+
+Since the AbstractServiceMock extends the AbstractService class, all of the features of that class are exposed to the user. The class allows a user to test a successful or unsuccessful service call using the following methods:
+
+```js
+    /**
+     * Used by mock services to call a successful mock service callback with a time delay to mimic network traffic.
+     *
+     * @param {*} response Contains the data packet from the successful service response.
+     * @param {Number} delayInMilliSeconds The number of milliseconds to delay the mock service callback.
+     */
+    delayedSuccess: function(response, delayInMilliSeconds)
+
+
+    /**
+     * Used by mock services to call a failed mock service callback with a time delay to mimic network traffic.
+     *
+     * @param {*} response Contains the data packet from the failed service response.
+     * @param {Number} delayInMilliSeconds The number of milliseconds to delay the mock service callback.
+     */
+    delayedFailure: function(response, delayInMilliSeconds)
+```
+
+Following is an example usage of mocking for success in the authenticate function of the AuthenticationServiceMock class:
+
+```js
+    /**
+     * The mock login service call.
+     *
+     * @param {String} username The username being authenticated.
+     * @param {String} password The password being authenticated.
+     */
+    authenticate: function(username, password) {
+        this.logger.debug("authenticate: username = " + username + ", password = " + password);
+
+        if(
+            (password == "a") ||
+            (password == "deftjs") ||
+            (password == "password") ||
+            (password == "qwerty")
+            ) {
+
+            var response = {
+                success: true,
+                sessionToken: "qwerty1234567890",
+                user: {
+                    firstName:"Brian",
+                    lastName:"Riley"
+                }
+            };
+
+            return this.delayedSuccess(response);
+        }
+        else {
+
+            var response = {
+                success: false
+            };
+
+            return this.delayedFailure(response);
+        }
+    },
+```
+
+Switching between mock or non-mock implementations is simply a matter of a change in the Deft.Injector.configure function:
+
+```js
+   // Configure the DeftJS IoC container
+    Deft.Injector.configure({
+
+        ////////////////////////////////////////////
+        // AUTHENTICATION
+        ////////////////////////////////////////////
+        // authenticationService: "CafeTownsend.service.AuthenticationService",
+        authenticationService:  "CafeTownsend.service.mock.AuthenticationServiceMock"
+    })
 
 ```
