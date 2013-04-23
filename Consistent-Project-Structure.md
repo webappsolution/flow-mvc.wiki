@@ -6,11 +6,11 @@ Consistent and thoughtful project structure is essential to all projects. The co
 
 Sencha suggests following a unified directory structure that is the same for every app. Although not mandatory, the suggestions should be considered as best-practice guidelines to keep your application well organized, extensible and maintainable. Check out the [Getting Started Guide](http://docs.sencha.com/ext-js/4-0/#!/guide/getting_started) for a detailed explanation on the suggestions for basic file structure. Here is the structure for our FlowMVC app:
 
-    build/                             --> output from the Sencha CMD tools
-    docs/                              --> output folder for JSDuck
-    src/FlowMVC/                       --> contains sencha mvc infrastructure
+    build/                             --> debuggable and production versions of flow generated from ant build
+    docs/                              --> output folder for JSDuck generated documentation
+    src/FlowMVC/                       --> contains flow source code
 
-        logger/                        --> contains wrapper to the Sencha logger
+        logger/                        --> contains logger
         mvc/                           --> base and abstract classes
              controller/               --> application service controllers
              event/                    --> application-level events used with event bus
@@ -28,7 +28,7 @@ Sencha suggests following a unified directory structure that is the same for eve
                   store/
              util/
     test/
-         lib/                          --> contains all 3rd party libraries
+         lib/                          --> contains all 3rd party libraries for unit tests
               deft-08.8/               --> the current [DeftJS](https://github.com/deftjs/) library
               jasmine-1.3.1/           --> the current [Jasmine](http://pivotal.github.com/jasmine/) unit testing library
               
