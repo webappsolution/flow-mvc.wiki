@@ -6,7 +6,7 @@ Consistent and thoughtful project structure is essential to all projects. The co
 
 Sencha suggests following a unified directory structure that is the same for every app. Although not mandatory, the suggestions should be considered as best-practice guidelines to keep your application well organized, extensible and maintainable. Check out the [Getting Started Guide](http://docs.sencha.com/ext-js/4-0/#!/guide/getting_started) for a detailed explanation on the suggestions for basic file structure. Here is the structure for our FlowMVC app:
 
-    build/                             --> debuggable and production versions of flow generated from ant build
+    build/                             --> debuggable and production versions of FlowMVC generated from ant build
     docs/                              --> output folder for JSDuck generated documentation
     src/FlowMVC/                       --> contains flow source code
 
