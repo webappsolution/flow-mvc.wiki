@@ -21,7 +21,7 @@ For enterprises struggling with the myriad of choices available, FlowMVC and the
 ## Documentation Overview
 
 *  [Consistant Project Structure](wiki/Consistent-Project-Structure)
-*  [Flex like Model-View-Controller-Service](wiki/MVCS)
+*  [Flex like Model-View-Controller-Service Architecture](wiki/MVCS)
 *  [Flex like Dependency injection](wiki/Dependency-Injection)
 *  [Flex like Event Bus](wiki/Event-Bus)
 *  [Flex like HTTP Data Services and Mocks](wiki/Data-Services-And-Mocks)
