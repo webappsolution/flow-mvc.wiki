@@ -1,9 +1,9 @@
 [Back to Wiki Home](https://github.com/WebAppSolutionInc/flow-mvc/wiki)
 
 
-Since Sencha ExtJS and Sencha Touch are based on the same core libraries, the MVC architecture was designed with
+Since Sencha ExtJS and Sencha Touch are based on the same core libraries, Flow's MVCS architecture was designed with
 reusability and portability in mind for applications that need to co-exist on the desktop and mobile platforms without 
-writing 100% unique code bases for each. For the most part, views and their mediators need to be specific to their 
+writing 100% unique code bases for each; where there are Sencha framework differences, FlowMVC aims to shield developers from those and offer up a consistent API for both ExtJS and Touch. For the most part, views and their mediators need to be specific to their 
 platform, whereas the application and business logic should be reusable by all.
 
 ![Screenshot](https://github.com/WebAppSolutionInc/sencha-cafe-townsend/raw/master/ref/images/sencha-mvcs-architecture.png)
