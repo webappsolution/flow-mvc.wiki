@@ -110,53 +110,7 @@ describe("App Test Suite", function() {
 
 Jasmine testing gets it scaffolding from an HTML file., [spec_runner.html] (http://webappsolutioninc.github.io/flow-mvc/test/spec-runner.html). The following example shows the loading of the dependencies and the loading of the actual tests:
 
-```js
-<head>
-    <title>ExtJS Unit Test: Sample App Jasmine Tests</title>
 
-    <!-- Jasmine -->
-    <script type="text/javascript" src="../../../lib/jasmine-1.3.1/jasmine.js"></script>
-    <script type="text/javascript" src="../../../lib/jasmine-1.3.1/jasmine-html.js"></script>
-    <link href="../../../lib/jasmine-1.3.1/jasmine.css" type="text/css" rel="stylesheet" />
+See the [Jasmine docs](http://pivotal.github.com/jasmine) for all of the various configurations, filters, and report types Jasmine supports:
 
-    <!-- ExtJS -->
-    <script type="text/javascript" charset="utf-8" src="../../../lib/ext-4.1.1a/ext-dev.js"></script>
 
-    <!-- Project specific requirements -->
-    <script type="text/javascript" src="../../../lib/log4javascript-1.4.5/log4javascript.js"></script>
-    <!--<script type="text/javascript" src="../../../lib/deft-0.8.8/deft-debug.js"></script>-->
-    <script type="text/javascript" src="app/app-loader.js"></script>
-
-    <!-- Classes to be tested / dependencies -->
-    <script type="text/javascript" src="../../../app/MyApp.js"></script>
-
-    <!-- UNIT TEST CLASSES -->
-    <script type="text/javascript" src="app/AppTestSuite.js"></script>
-
-</head>
-```
-
-The code within the body kicks things off on page load. See the [Jasmine docs](http://pivotal.github.com/jasmine) for all of the various configurations, filters, and report types Jasmine supports:
-
-```js
-<body>
-
-    <div id="test"></div>
-
-    <script type="text/javascript">
-        var jasmineEnv = jasmine.getEnv();
-        var trivialReporter = new jasmine.TrivialReporter();
-
-        jasmineEnv.updateInterval = 1000;
-
-        jasmineEnv.addReporter(trivialReporter);
-
-        jasmineEnv.specFilter = function(spec) {
-            return trivialReporter.specFilter(spec);
-        };
-
-        jasmineEnv.execute();
-    </script>
-
-</body>
-```
