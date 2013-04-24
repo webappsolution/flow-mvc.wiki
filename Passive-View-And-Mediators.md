@@ -6,8 +6,7 @@
 
 The true beauty to the Passive View, is that there is should be no functional code in the view. This allows the design side of the house to do their thing while the dev side of the house does theirs. This obviously simplifies test coverage and facilitates swapping of views.
 
-In FlowMVC, we use Mediators as the view controller. We've provided the AbstractMediator class to abstract some common functionality into a lifecycle pattern the Mediator goes through. The class extends Deft.mvc.Controller; it should be noted that [DeftJS](https://github.com/deftjs/DeftJS) provides all the heavy lifting to create and hookup a 
-mediator to a view.
+In FlowMVC, we use Mediators as the view controller. We've provided the AbstractMediator class to abstract some common functionality into a lifecycle pattern the Mediator goes through. The class extends Deft.mvc.Controller; it should be noted that [DeftJS](https://github.com/deftjs/DeftJS) provides all the heavy lifting to create and hookup a mediator to a view and FlowMVC simply takes advantage of that good work. 
 
  * The mediator essentially fulfills the passive view pattern for a given view -- acts like a view controller,
  * We chose to use the suffix Mediator simply to distinguish it from application Controllers that interact with
