@@ -20,14 +20,14 @@ For enterprises struggling with the myriad of choices available, FlowMVC and the
 
 ## Documentation Overview
 
-*  [Consistant Project Structure](wiki/Consistent-Project-Structure)
-*  [Flex like Model-View-Controller-Service Architecture](wiki/MVCS)
-*  [Flex like Dependency injection](wiki/Dependency-Injection)
-*  [Flex like Event Bus](wiki/Event-Bus)
-*  [Flex like HTTP Data Services and Mocks](wiki/Data-Services-And-Mocks)
-*  [Flex like implementation of Passive View using Mediators](wiki/Passive-View-And-Mediators)
-*  [FlexUnit like tests using Jasmine for both functional and asynchronous code blocks](wiki/Running-Unit-Tests)
-*  [Reuse of code between ExtJS and Touch versions](wiki/Reusing-Sencha-Code)
+*  [Consistant Project Structure](https://github.com/WebAppSolutionInc/flow-mvc/wiki/Consistent-Project-Structure)
+*  [Model-View-Controller-Service](https://github.com/WebAppSolutionInc/flow-mvc/wiki/MVCS-Architecture)
+*  [Dependency injection](https://github.com/WebAppSolutionInc/flow-mvc/wiki/Dependency-Injection)
+*  [Event Bus](https://github.com/WebAppSolutionInc/flow-mvc/wiki/Event-Bus)
+*  [HTTP Data Services and Mocks](https://github.com/WebAppSolutionInc/flow-mvc/wiki/Data-Services-And-Mocks)
+*  [Implementation of Passive View using Mediators](https://github.com/WebAppSolutionInc/flow-mvc/wiki/Passive-View-And-Mediators)
+*  [Jasmine Unit Tests for both functional and asynchronous code blocks](https://github.com/WebAppSolutionInc/flow-mvc/wiki/Running-Unit-Tests)
+*  [Reuse of code between ExtJS and Touch versions](https://github.com/WebAppSolutionInc/flow-mvc/wiki/Reusing-Sencha-Code)
 *  [AsDoc like JSDuck Documentation](https://github.com/senchalabs/jsduck)
 *  [FlowMVC API Docs](http://www.webappsolution.com)
-*  [Resources](wiki/Resources)
+*  [Resources](https://github.com/WebAppSolutionInc/flow-mvc/wiki/Resources)
