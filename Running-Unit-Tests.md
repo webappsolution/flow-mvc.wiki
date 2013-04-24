@@ -108,7 +108,7 @@ describe("App Test Suite", function() {
 
 # Setup
 
-Jasmine testing gets it scaffolding from HTML file, spec_runner.html in the CafeTownsend test/unit-test/extjs/app directory. This file is analogous to the scaffolding built by FlexUnit. The following example shows the loading of the dependencies and the loading of the actual tests:
+Jasmine testing gets it scaffolding from HTML file, spec_runner.html in the CafeTownsend test/unit-test/extjs/app directory. The following example shows the loading of the dependencies and the loading of the actual tests:
 
 ```js
 <head>
