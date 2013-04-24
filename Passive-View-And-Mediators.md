@@ -40,16 +40,7 @@ When the Sencha framework creates the class, the init function is called after t
     init: function() {
         FlowMVC.mvc.mediator.AbstractMediator.logger.debug("init");
 
-        try {
-            this.setupGlobalEventListeners();
-        } catch(err) {
-            FlowMVC.mvc.mediator.AbstractMediator.logger.error("init: " +
-                "\n\t " +
-                "Can't get access to the application property in the Controller because its undefined. " +
-                "\n\t " +
-                "If a concrete controller class extends this, why is this.getApplication() undefined in " +
-                "AbstractMediator.init() ???");
-        }
+        this.setupGlobalEventListeners();
     }
 ```
 
