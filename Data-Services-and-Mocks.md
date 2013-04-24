@@ -52,7 +52,7 @@ A typical Flex Controller class that uses this Service might look like this:
     }
 ```
 
-In FlowMVC, we've created AsyncToken and Responder classes that make using the library for RPC operations feel very familiar to the code you write in a Flex application. We've also provided AbstractController, AbstractService, AbstractServiceMock, and AbstractEvent classes as convenience class that you override to facilitate use of the framework. These classes further help to abstract some of the underlying complexities into familiar Flex-like patterns.
+In FlowMVC, we've created AsyncToken and Responder classes that make using the library for RPC operations feel very familiar to the code you write in a Flex application. We've also provided AbstractController, AbstractService, AbstractServiceMock, and AbstractEvent classes as convenience class that you override to facilitate use of the framework. These classes further help to abstract some of the underlying complexities into well established patterns.
 
 
 Here we have an example of using the AbstractController in a concrete example within the [CafeTownsend Project](https://github.com/WebAppSolutionInc/sencha-cafe-townsend)
