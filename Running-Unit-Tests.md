@@ -4,7 +4,7 @@
 
 We've chose [Jasmine](http://pivotal.github.com/jasmine) for a unit testing framework. Jasmine is a behavior driven development (BDD) framework. It does not depend on any other JavaScript frameworks. It does not require a DOM. And it has a clean, obvious syntax so that you can easily write tests. It allows your tests to be run in a lot of other environments - Rails, PHP, Node.js, Palm webOS, and even iPhone (say PhoneGap).
 
-For Flex developers familiar with FlexUnit, Jasmine is a fairly trivial framework to understand. 
+For developers familiar with JUnit, FlexUnit, or unit testing frameworks for other languages, Jasmine is a fairly trivial framework to understand. 
 
 Where in Flex we had:
 
