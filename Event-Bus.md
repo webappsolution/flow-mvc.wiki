@@ -3,9 +3,9 @@
 
 On the [Dependency Injection](Dependency-Injection) page, we gave an example for wiring up the FlowMVC EventDispatcher, or, event bus. 
 
-Flex developers familiar with frameworks like Parsley and Swiz are familiar with the notion of an event bus for dispatching events across their applications within both local and global scopes. Sencha provides the Observable class which is a mixin that provides a common interface for publishing events. Classes using this mixin can use the fireEvent and fireAction methods to notify listeners of events on the class. FlowMVC has wrapped this class in the EventDispatcher class. We've provide convenience methods that should feel very familiar to how event dispatching is accomplished in Flex. 
+The notion of an event bus for dispatching events across applications with both local and global scope, supports the best practice of keeping objects loosely coupled. Sencha provides the Observable class which is a mixin that provides a common interface for publishing events. Classes using this mixin can use the fireEvent and fireAction methods to notify listeners of events on the class. FlowMVC has wrapped this class in the EventDispatcher class. 
 
-Here we have the function addGlobalEventListener. Similar to Flex, developers use this function to tell the class to listen to the global event system and listen for a specific named event within a given scope.
+Here we have the function addGlobalEventListener. Developers use this function to tell the class to listen to the global event system and listen for a specific named event within a given scope.
 
 
 ```js
