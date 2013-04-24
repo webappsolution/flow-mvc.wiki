@@ -48,7 +48,7 @@ The following example illustrates a controller listening to and handling an appl
  */
 setupGlobalEventListeners: function() {
     this.callParent();
-    console.log("AuthenticationController.setupGlobalEventListeners");
+    logger.debug("setupGlobalEventListeners");
 
     this.addGlobalEventListener(CafeTownsend.event.AuthenticationEvent.LOGIN, this.onLogin, this);
 },
@@ -62,7 +62,7 @@ setupGlobalEventListeners: function() {
 onLogin: function(event) {
     var username = event.username;
     var password = event.password;
-    console.log("AuthenticationController.onLogin: username = %s, password = %s", username, password);
+    logger.debug("onLogin");
 
     this.login(username, password);
 },
@@ -74,7 +74,7 @@ onLogin: function(event) {
  * @param {Object} response  The response data packet from the successful service call.
  */
 loginSuccess: function(response) {
-    console.info("AuthenticationController.loginSuccess");
+    logger.debug("loginSuccess");
 
     // The server will send a token that can be used throughout the app to confirm that the user is authenticated.
     this.setSessionToken(response.sessionToken);
