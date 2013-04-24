@@ -131,7 +131,7 @@ Ext.define("CafeTownsend.service.AuthenticationService", {
 
 ```
 
-Here the call to the authenticate function in the service is made within the controller login function. Note that the callbacks for success and failure are passed in just like in the Flex version:
+Here the call to the authenticate function in the service is made within the controller login function. Note that the callbacks for success and failure are passed in:
 
 ```js
     /**
@@ -180,7 +180,7 @@ Here the call to the authenticate function in the service is made within the con
 
 ```
 
-Using [Sencha's DelayedTask](http://docs.sencha.com/touch/2-1/#!/api/Ext.util.DelayedTask) class, we've FlowMVC provides a simple AbstractServiceMock class that users can extend for mocking when back end services are not readily available.
+Using [Sencha's DelayedTask](http://docs.sencha.com/touch/2-1/#!/api/Ext.util.DelayedTask) class, FlowMVC provides a simple AbstractServiceMock class that users can extend for mocking when back end services are not readily available.
 
 Since the AbstractServiceMock extends the AbstractService class, all of the features of that class are exposed to the user. The class allows a user to test a successful or unsuccessful service call using the following methods:
 
@@ -226,8 +226,8 @@ Following is an example usage of mocking for success in the authenticate functio
                 success: true,
                 sessionToken: "qwerty1234567890",
                 user: {
-                    firstName:"Brian",
-                    lastName:"Riley"
+                    firstName:"John",
+                    lastName:"Doe"
                 }
             };
 
