@@ -108,7 +108,7 @@ describe("App Test Suite", function() {
 
 # Setup
 
-Jasmine testing gets it scaffolding from an HTML file., [spec_runner.html] (http://webappsolutioninc.github.io/flow-mvc/test/spec-runner.html). The following example shows the loading of the dependencies and the loading of the actual tests:
+Jasmine testing gets it scaffolding from an HTML file., [spec-runner.html] (http://webappsolutioninc.github.io/flow-mvc/test/spec-runner.html). The following example shows the loading of the dependencies and the loading of the actual tests:
 
 
 See the [Jasmine docs](http://pivotal.github.com/jasmine) for all of the various configurations, filters, and report types Jasmine supports:
