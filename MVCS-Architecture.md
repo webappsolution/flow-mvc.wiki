@@ -1,4 +1,4 @@
-[Back to Wiki Home](https://github.com/WebAppSolutionInc/flow-mvc/wiki)
+[Back to Wiki Home](https://github.com/webappsolution/flow-mvc/wiki)
 
 
 Since Sencha ExtJS and Sencha Touch are based on the same core libraries, Flow's MVCS architecture was designed with
