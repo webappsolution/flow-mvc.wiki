@@ -1,4 +1,4 @@
-[Back to Wiki Home](https://github.com/WebAppSolutionInc/flow-mvc/wiki)
+[Back to Wiki Home](https://github.com/webappsolution/flow-mvc/wiki)
 
 
 FlowMVC leverages [DeftJS](https://github.com/deftjs/) for dependency injection. Flex developers will find this a familiar concept from the use of frameworks like Parsley and Swiz. Dependency injection allows for configuration of dependencies either at run time or compile time. This decoupling allows developers to easily switch implementations for things like mocking of either services (dev or prod) or models at will. 
