@@ -1,4 +1,4 @@
-[Back to Wiki Home](https://github.com/WebAppSolutionInc/flow-mvc/wiki)
+[Back to Wiki Home](https://github.com/webappsolution/flow-mvc/wiki)
 
 
 FlowMVC follows in the spirit of MVCS (MVC with Services) when it comes to the architecture of the responsibility of the Controller layer. What this means is that there is a separation of concerns that splits out some of the functionality of the Controller, specifically, the interface to the remote services. 
@@ -55,7 +55,7 @@ A typical Flex Controller class that uses this Service might look like this:
 In FlowMVC, we've created AsyncToken and Responder classes that make using the library for RPC operations feel very familiar to the code you write in a Flex application. We've also provided AbstractController, AbstractService, AbstractServiceMock, and AbstractEvent classes as convenience class that you override to facilitate use of the framework. These classes further help to abstract some of the underlying complexities into well established patterns.
 
 
-Here we have an example of using the AbstractController in a concrete example within the [CafeTownsend Project](https://github.com/WebAppSolutionInc/sencha-cafe-townsend)
+Here we have an example of using the AbstractController in a concrete example within the [CafeTownsend Project](https://github.com/webappsolution/sencha-cafe-townsend)
 
 ```js
 /**
