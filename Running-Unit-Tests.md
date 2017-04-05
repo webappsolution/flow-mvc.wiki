@@ -1,4 +1,4 @@
-[Back to Wiki Home](https://github.com/WebAppSolutionInc/flow-mvc/wiki)
+[Back to Wiki Home](https://github.com/webappsolution/flow-mvc/wiki)
 
 # Jasmine
 
@@ -107,8 +107,6 @@ describe("App Test Suite", function() {
 ```
 
 # Setup
-
-Jasmine testing gets it scaffolding from an HTML file; FlowMVC's live set of unit tests can be run here: [spec-runner.html] (http://webappsolutioninc.github.io/flow-mvc/test/spec-runner.html). 
 
 See the [Jasmine docs](http://pivotal.github.com/jasmine) for all of the various configurations, filters, and report types Jasmine supports:
 
