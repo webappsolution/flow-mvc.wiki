@@ -1,4 +1,4 @@
-[Back to Wiki Home](https://github.com/WebAppSolutionInc/flow-mvc/wiki)
+[Back to Wiki Home](https://github.com/webappsolution/flow-mvc/wiki)
 
 #Passive View
 
@@ -54,7 +54,7 @@ In the AbstractMediator, the setupGlobalEventListeners functions is merely a mar
     }
 ```
 
-Here is an example from the LoginMediator in the [CafeTownsend Project](https://github.com/WebAppSolutionInc/sencha-cafe-townsend). Developers simply need to add there global event listeners here.
+Here is an example from the LoginMediator in the [CafeTownsend Project](https://github.com/webappsolution/sencha-cafe-townsend). Developers simply need to add there global event listeners here.
 
 ```js
     /**
